@@ -1,0 +1,35 @@
+.btn {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+/* center the button */
+.btn-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.submit-btn {
+  width: 100%;
+  max-width: 1164px;   /* matches the image width */
+  height: 200px;       /* close to image height */
+  
+  background-color: #8b0f3a; /* wine/maroon color */
+  color: white;
+  
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: 1px;
+
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* optional hover effect */
+.submit-btn:hover {
+  opacity: 0.9;
+}
